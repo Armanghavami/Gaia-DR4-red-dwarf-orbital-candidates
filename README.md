@@ -47,12 +47,31 @@ Masses are posterior medians with 16–84 % ranges in Jupiter masses; periods in
 
 All 36 signals, with the brown-dwarf and stellar candidates and every diagnostic, are in the candidate table.
 
+## Pictures: one system of each kind
+
+Ray-traced views computed from the paper's orbits and masses, each at periastron (closest approach), in front of the real Gaia DR3 sky at the system's position. Click for full size (2560 × 1440). How they are made, and what is assumed, is in [pictures/code](pictures/code/README.md).
+
+[![Planet No. 3: a gas giant seen as a thin crescent lit by its orange host star, with a dense star field behind](pictures/planet_No3_2MJ_K_dwarf_1280.jpg)](pictures/planet_No3_2MJ_K_dwarf.jpg)
+
+**Planet, No. 3** (Gaia DR4 3027746820345132160, 47.6 pc). A 2.1 Jupiter-mass planet on a 677-day, e = 0.37 orbit around a 0.78 solar-mass K dwarf (4,700 K), seen from 269,000 km at its closest approach of 0.88 AU, where the star is 0.22° in radius. One of the three most secure planet candidates.
+
+[![Brown dwarf No. 22: a dark sphere with a thin orange crescent next to a small bright red dwarf](pictures/brown_dwarf_No22_22MJ_1280.jpg)](pictures/brown_dwarf_No22_22MJ.jpg)
+
+**Brown dwarf, No. 22** (Gaia DR4 5771915981123227904, 41.4 pc). A 22 Jupiter-mass brown dwarf on a 962-day orbit around a 0.14 solar-mass red dwarf (3,000 K). With e = 0.94 it swings in to 0.062 AU (9 million km); too cool (about 450 K) to glow in visible light, it shows only the crescent lit by its star. The eccentricity is poorly constrained (flag E), so the closest approach is uncertain.
+
+[![Star companion No. 30: a glowing orange low-mass star in the foreground and its small, brighter host star](pictures/star_companion_No30_0.08Msun_1280.jpg)](pictures/star_companion_No30_0.08Msun.jpg)
+
+**Star, No. 30** (Gaia DR4 1342856060928778624, 49.4 pc). An 80 Jupiter-mass (0.08 solar-mass) companion at the hydrogen-burning limit, glowing at about 2,600 K, on a 94.5-day orbit around a 0.17 solar-mass red dwarf (3,100 K), here at its closest approach of 0.041 AU (e = 0.84, flag E).
+
+Assumed, not measured: the companions' radii, temperatures and cloud colours, and the camera position. The background stars are exposed separately, as in a composite photograph.
+
 ## Folders
 
 | Folder | Content |
 |---|---|
 | paper | Manuscript (PDF and Markdown) and figures |
 | tables | Candidate table, secondary signals, the correction (table and formula), posterior samples of all 36 orbits and of the prior-sensitivity runs, and the validation tables (null tests, injection-recovery, held-out test, Tables 1 and 1b, exact-weight check) |
+| pictures | Ray-traced pictures of one planet, one brown dwarf and one star companion, and the scripts that make them |
 | code | Transit averaging, correction, period search, orbit posterior and companion mass, a self-contained example on simulated data, and scripts that reproduce every table, figure and test of the paper; see [code/README.md](code/README.md) |
 
 The transit-mean file of the 26,588 stars (107 MB) is too large for GitHub. It is in the Zenodo record, inside `gaia_dr4_red_dwarf_code.zip`; put it in `code/data/` to run the reproduction scripts.
