@@ -1,0 +1,3 @@
+__pycache__/
+*.pyc
+code/data/gaia_dr4_transit_means_50pc.npz

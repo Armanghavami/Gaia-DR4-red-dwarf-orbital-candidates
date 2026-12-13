@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "A colour-dependent error in Gaia DR4 epoch astrometry of red dwarfs, a correction, and 34 additional orbital candidates within 50 pc"
+authors:
+  - family-names: Ghavami
+    given-names: Arman
+type: software
+version: 3.2.0
+date-released: 2026-12-13
+repository-code: "https://github.com/Armanghavami/Gaia-DR4-red-dwarf-orbital-candidates"
+license: MIT
+doi: 10.5281/zenodo.25138179
+keywords:
+  - Gaia DR4
+  - astrometry
+  - exoplanets
+  - brown dwarfs
+  - M dwarfs
+  - red dwarfs
